@@ -82,32 +82,7 @@
   <img src="https://github-readme-tech-stack.vercel.app/api/cards?title=&lineCount=2&line1=laravel,laravel,f05340;livewire,livewire,fb70a9;tailwindcss,Tailwind,06b6d4&line2=mysql,mysql,00758F;stripe,Stripe,008CDD;openai,OpenAI,412991" alt="Tech Stack Cards" />
 </div>
 
-## 📦 Installation & Setup
 
-Want to run this masterpiece locally? Follow these steps:
-
-```bash
-# 1. Clone the repository
-git clone https://github.com/your-repo/ai-compliance-saas.git
-cd ai-compliance-saas
-
-# 2. Install PHP and NPM dependencies
-composer install
-npm install && npm run build
-
-# 3. Environment Configuration
-cp .env.example .env
-php artisan key:generate
-
-# 4. Fill in your .env credentials
-# (Database, Stripe keys, OpenAI keys, Mailer config)
-
-# 5. Run Migrations & Seed the Database
-php artisan migrate:fresh --seed
-
-# 6. Start the development server
-php artisan serve
-```
 
 ## 🎥 Quick Look (Animations)
 
